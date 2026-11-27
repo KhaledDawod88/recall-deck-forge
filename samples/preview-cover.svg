@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="Introductory Statistics: Core Recall deck cover">
+  <rect width="794" height="1123" fill="#ffffff"/>
+  <rect x="0" y="0" width="794" height="10" fill="#1f5f4e"/>
+  <text x="98" y="150" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="3" fill="#1f5f4e">STAT 101 &#183; EXAM WEEK</text>
+  <text x="98" y="212" font-family="Georgia, serif" font-size="40" font-weight="600" fill="#14161a">Recall deck</text>
+  <text x="98" y="256" font-family="Georgia, serif" font-size="22" fill="#5a616b">Introductory Statistics: Core Recall</text>
+  <line x1="98" y1="286" x2="696" y2="286" stroke="#1f5f4e" stroke-width="2"/>
+  <text x="98" y="330" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#14161a">24 cards &#160;&#183;&#160; 4 topics &#160;&#183;&#160; importable as TSV and printable as cut-out cards</text>
+  <text x="98" y="436" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2" fill="#5a616b">TOPICS</text>
+  <text x="98" y="470" font-family="Georgia, serif" font-size="15" fill="#14161a">describing-data</text><text x="696" y="470" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5a616b">6 cards</text><line x1="98" y1="480" x2="696" y2="480" stroke="#cfd3da"/><text x="98" y="502" font-family="Georgia, serif" font-size="15" fill="#14161a">inference</text><text x="696" y="502" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5a616b">8 cards</text><line x1="98" y1="512" x2="696" y2="512" stroke="#cfd3da"/><text x="98" y="534" font-family="Georgia, serif" font-size="15" fill="#14161a">probability</text><text x="696" y="534" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5a616b">7 cards</text><line x1="98" y1="544" x2="696" y2="544" stroke="#cfd3da"/><text x="98" y="566" font-family="Georgia, serif" font-size="15" fill="#14161a">regression</text><text x="696" y="566" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5a616b">3 cards</text><line x1="98" y1="576" x2="696" y2="576" stroke="#cfd3da"/>
+  <text x="98" y="1004" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#6b7280">Built from OpenStax Introductory Statistics 2e (CC BY 4.0)</text>
+  <text x="696" y="1004" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#6b7280">spaced repetition &#183; one idea per card</text>
+</svg>
