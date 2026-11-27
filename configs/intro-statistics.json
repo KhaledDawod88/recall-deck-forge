@@ -1,0 +1,159 @@
+{
+  "deck": {
+    "name": "Introductory Statistics: Core Recall",
+    "code": "STAT 101",
+    "term": "Exam week",
+    "lede": "Twenty-four cards for the ideas that decide most of the marks: the shape of data, the rules of probability, the logic of inference, and how a line fits.",
+    "default_tag": "general",
+    "source": {
+      "name": "OpenStax Introductory Statistics 2e",
+      "license": "CC BY 4.0"
+    }
+  },
+  "cards": [
+    {
+      "id": "c01",
+      "tag": "describing-data",
+      "front": "Mean or median: which one moves when an outlier arrives?",
+      "back": "The mean. It adds up every value, so one extreme value drags it. The median only counts positions, so it barely moves."
+    },
+    {
+      "id": "c02",
+      "tag": "describing-data",
+      "front": "What does the standard deviation measure?",
+      "back": "The typical distance of a value from the mean, in the data's own units. The variance is its square, in squared units."
+    },
+    {
+      "id": "c03",
+      "tag": "describing-data",
+      "front": "Interquartile range, and the 1.5 x IQR outlier rule",
+      "back": "IQR = Q3 - Q1, the spread of the middle half. A value below Q1 - 1.5(IQR) or above Q3 + 1.5(IQR) is flagged as an outlier."
+    },
+    {
+      "id": "c04",
+      "tag": "describing-data",
+      "front": "State the 68-95-99.7 rule",
+      "back": "For a normal distribution, about 68% of values lie within 1 standard deviation of the mean, 95% within 2, and 99.7% within 3."
+    },
+    {
+      "id": "c05",
+      "tag": "describing-data",
+      "front": "z-score: formula, and how to read it",
+      "back": "z = (x - mean) / standard deviation. It says how many standard deviations a value sits above or below the mean, so it compares across units."
+    },
+    {
+      "id": "c06",
+      "tag": "describing-data",
+      "front": "Where do mean and median sit in a skewed distribution?",
+      "back": "Symmetric: mean about equal to median. Right-skewed (long tail high): mean > median. Left-skewed: mean < median."
+    },
+    {
+      "id": "c07",
+      "tag": "probability",
+      "front": "Correlation r: its range, and what it does not tell you",
+      "back": "-1 <= r <= 1. It measures the strength of a straight-line association only: no causation, and no sign of a strong curved relationship."
+    },
+    {
+      "id": "c08",
+      "tag": "probability",
+      "front": "Addition rule for P(A or B)",
+      "back": "P(A or B) = P(A) + P(B) - P(A and B). Subtract the overlap once, or the outcomes in both events are counted twice."
+    },
+    {
+      "id": "c09",
+      "tag": "probability",
+      "front": "Multiplication rule for independent events",
+      "back": "P(A and B) = P(A) x P(B), and only when the events are independent. With dependence you need P(A and B) = P(A) x P(B | A)."
+    },
+    {
+      "id": "c10",
+      "tag": "probability",
+      "front": "Conditional probability P(A | B)",
+      "back": "P(A | B) = P(A and B) / P(B). It rescales the world to the cases where B happened, so the denominator is P(B)."
+    },
+    {
+      "id": "c11",
+      "tag": "probability",
+      "front": "Complement rule, and when it saves time",
+      "back": "P(not A) = 1 - P(A). Use it for 'at least one' questions: P(at least one) = 1 - P(none)."
+    },
+    {
+      "id": "c12",
+      "tag": "probability",
+      "front": "Expected value of a discrete random variable",
+      "back": "E(X) = sum of x times P(x). It is the long-run average, and it need not be a value the variable can actually take."
+    },
+    {
+      "id": "c13",
+      "tag": "probability",
+      "front": "Law of large numbers, in one line",
+      "back": "As the number of trials grows, the sample mean settles toward the expected value. Short runs stay noisy, and that is not a paradox."
+    },
+    {
+      "id": "c14",
+      "tag": "inference",
+      "front": "Central limit theorem",
+      "back": "The mean of a large enough random sample is approximately normal whatever the population's shape, with standard deviation sigma / sqrt(n)."
+    },
+    {
+      "id": "c15",
+      "tag": "inference",
+      "front": "Standard error of the mean, and the sqrt(n) trap",
+      "back": "SE = s / sqrt(n). Because of the square root, four times the data only halves the standard error."
+    },
+    {
+      "id": "c16",
+      "tag": "inference",
+      "front": "What a 95% confidence interval actually means",
+      "back": "If we repeated the sampling many times, about 95% of intervals built this way would contain the true parameter. Not: 95% chance this interval contains it."
+    },
+    {
+      "id": "c17",
+      "tag": "inference",
+      "front": "How does the margin of error shrink?",
+      "back": "It scales with 1 / sqrt(n). To halve the margin of error you need four times the sample, not twice."
+    },
+    {
+      "id": "c18",
+      "tag": "inference",
+      "front": "Null and alternative hypotheses",
+      "back": "H0 is the no-effect, no-difference default we test against. Ha is the effect we are looking for, and it is written before the data arrives."
+    },
+    {
+      "id": "c19",
+      "tag": "inference",
+      "front": "p-value, in one sentence",
+      "back": "The probability of data at least as extreme as the data observed, if H0 were true. It is not the probability that H0 is true."
+    },
+    {
+      "id": "c20",
+      "tag": "inference",
+      "front": "Type I and Type II error",
+      "back": "Type I: rejecting a true H0, at rate alpha. Type II: failing to reject a false H0, at rate beta. Power is 1 - beta."
+    },
+    {
+      "id": "c21",
+      "tag": "inference",
+      "front": "What the significance level alpha is for",
+      "back": "It is the rejection threshold fixed before the test: reject H0 when p < alpha. alpha = 0.05 is a convention, not a law of nature."
+    },
+    {
+      "id": "c22",
+      "tag": "regression",
+      "front": "Least-squares regression line",
+      "back": "y-hat = a + b x, with b = r (sy / sx) and a = mean(y) - b mean(x). It minimises the sum of squared residuals."
+    },
+    {
+      "id": "c23",
+      "tag": "regression",
+      "front": "R squared, in words",
+      "back": "The share of the variation in y explained by the straight-line fit in x. High R squared does not prove the line is the right model."
+    },
+    {
+      "id": "c24",
+      "tag": "regression",
+      "front": "Residual, and what a pattern in the residuals means",
+      "back": "Residual = observed y - predicted y. A pattern in a residual plot means a straight line is the wrong shape for the data."
+    }
+  ]
+}
